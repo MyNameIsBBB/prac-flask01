@@ -1,0 +1,33 @@
+h1 {
+  background: gray;
+  padding: 20px;
+}
+
+.news-items {
+  margin: 10px 0;
+}
+
+#main_news_list .news-items {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+.highlight {
+  color: red;
+}
+
+/* exercise: second news item */
+#news_item_2 {
+  background: green;
+  font-size: 1.5em;
+}
+
+#news_item_2 a {
+  color: white;
+}
+
+/* exercise: highlight only inside first dummy list */
+#first_dummy_list .highlight {
+  font-size: 1.5em;
+  background: yellow;
+}
